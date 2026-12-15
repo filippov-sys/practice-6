@@ -1,3 +1,5 @@
+import java.util.*;
+
 public class Robot implements Runnable, Swimmable, Participant{
     private String name;
     private int energy;
@@ -16,6 +18,8 @@ public class Robot implements Runnable, Swimmable, Participant{
     }
 
     public void run(int distance){
+        Random random = new Random();
+        int ranumber = random.nextInt(1, 101);
         if (distance == 0) {
             System.out.println("дистанция 0");
             return;
