@@ -15,5 +15,18 @@ public class Robot implements Runnable, Swimmable, Participant{
         this.energy = energy;
     }
 
-    
+    public void run(int distance){
+        if (distance == 0) {
+            System.out.println("дистанция 0");
+            return;
+        }
+        while (distance >= 100 && this.energy >= 10){
+            distance -= 100;
+            setEnergy(this.energy - 10);
+        }
+        if (distance > 0 && this.energy >= 5) {
+            distance = 0;
+            setEnergy(this.energy - 5);
+        }
+    }
 }
