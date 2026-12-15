@@ -28,6 +28,7 @@ public class Robot implements Runnable, Swimmable, Participant{
             if (distance > 100) {
                 setEnergy(this.energy - 10);
             }
+            distance -= runSpeed;
         }
     }
 }
